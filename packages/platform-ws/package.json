@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "tslib": "2.7.0",
-    "ws": "8.18.0"
+    "ws": "8.23.0"
   },
   "peerDependencies": {
     "@nestjs/common": "^10.0.0",
